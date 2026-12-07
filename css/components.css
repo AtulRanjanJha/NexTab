@@ -1,0 +1,25 @@
+.ncx-comp { position: absolute; max-width: 96vw; }
+.ncx-comp[hidden] { display: none; }
+
+.ncx-clock { font-size: min(calc(var(--fs, 128) * 1px), 22vw); font-weight: var(--fw, 200); color: var(--color, #fff);
+  line-height: 1; letter-spacing: -.02em; font-variant-numeric: tabular-nums; text-align: center; white-space: nowrap;
+  text-shadow: 0 4px 40px rgba(0,0,0,.35); }
+.ncx-clock .sec { font-size: .38em; opacity: .6; margin-left: .15em; letter-spacing: 0; }
+.ncx-date { font-size: min(calc(var(--fs, 22) * 1px), 6vw); font-weight: 400; color: var(--color, rgba(255,255,255,.86));
+  text-align: center; white-space: nowrap; text-shadow: 0 2px 20px rgba(0,0,0,.4); letter-spacing: .01em; }
+
+.ncx-search { width: min(calc(var(--w, 640) * 1px), 92vw); }
+.ncx-search form { display: flex; align-items: center; gap: 14px; height: calc(var(--h, 56) * 1px); padding: 0 22px 0 20px;
+  border-radius: calc(var(--r, 999) * 1px); background: var(--bg, rgba(255,255,255,.14));
+  -webkit-backdrop-filter: blur(calc(var(--blur, 18) * 1px)); backdrop-filter: blur(calc(var(--blur, 18) * 1px));
+  border: 1px solid var(--border, rgba(255,255,255,.22)); box-shadow: 0 8px 32px rgba(0,0,0,.28);
+  transition: box-shadow .2s, background .2s, transform .2s; }
+.ncx-search form:hover { box-shadow: 0 10px 40px rgba(0,0,0,.36); }
+.ncx-search form:focus-within { box-shadow: 0 0 0 2px var(--glow, #8ab4f8), 0 12px 44px rgba(0,0,0,.4); }
+.ncx-search .logo { flex: none; width: 24px; height: 24px; display: grid; place-items: center; color: var(--text, #fff); opacity: .9; }
+.ncx-search input { flex: 1; min-width: 0; height: 100%; border: 0; outline: 0; background: transparent; color: var(--text, #fff);
+  font: inherit; font-size: 17px; }
+.ncx-search input::placeholder { color: var(--text, #fff); opacity: .55; }
+.ncx-search .go { flex: none; display: grid; place-items: center; width: 34px; height: 34px; margin-right: -8px; border: 0; border-radius: 50%;
+  background: transparent; color: var(--text, #fff); opacity: .7; cursor: pointer; transition: background .15s, opacity .15s; }
+.ncx-search .go:hover, .ncx-search .go:focus-visible { background: rgba(127,127,127,.25); opacity: 1; outline: 0; }
