@@ -8,36 +8,28 @@ It combines a configurable search interface, dynamic wallpapers, customizable cl
 The project uses Chrome Extension Manifest V3, native browser APIs, and a modular JavaScript architecture to manage UI components, configuration state, and local media storage.
 
 ---
-
 ## Preview
 
-<!-- Replace these placeholders with actual screenshots -->
-
 <p align="center">
-  <img src="screenshots/home.png" alt="NexTab Main Interface" width="100%">
+  <img src="screenshots/image.png" alt="NexTab Main Interface" width="100%">
 </p>
-
 <p align="center">
   <em>Main New Tab interface with customizable search and background</em>
 </p>
 
 <p align="center">
-  <img src="screenshots/settings.png" alt="NexTab Settings Interface" width="85%">
+  <img src="screenshots/image1.png" alt="NexTab Settings Interface" width="85%">
 </p>
-
 <p align="center">
   <em>Premium dark settings interface</em>
 </p>
 
 <p align="center">
-  <img src="screenshots/background.png" alt="NexTab Background Customization" width="85%">
+  <img src="screenshots/image2.png" alt="NexTab Background Customization" width="85%">
 </p>
-
 <p align="center">
   <em>Wallpaper and appearance customization</em>
 </p>
-
----
 
 ## Features
 
@@ -106,29 +98,6 @@ The interface uses a compact dark graphite design with translucent surfaces, sub
 - IndexedDB handles local wallpaper file persistence.
 
 ---
-## Preview
-
-<p align="center">
-  <img src="screenshots/image.png" alt="NexTab Main Interface" width="100%">
-</p>
-<p align="center">
-  <em>Main New Tab interface with customizable search and background</em>
-</p>
-
-<p align="center">
-  <img src="screenshots/image1.png" alt="NexTab Settings Interface" width="85%">
-</p>
-<p align="center">
-  <em>Premium dark settings interface</em>
-</p>
-
-<p align="center">
-  <img src="screenshots/image2.png" alt="NexTab Background Customization" width="85%">
-</p>
-<p align="center">
-  <em>Wallpaper and appearance customization</em>
-</p>
-
 ## Technical Architecture
 
 NexTab follows a modular JavaScript architecture that separates component rendering, UI management, configuration state, and storage operations.
